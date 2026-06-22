@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Focus Tracker</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    />
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="loader-box">
+            <div class="loader-square"></div>
+        </div>
+
+        <div class="email-container">
+
+            <h1>Deep focus is becoming rare.</h1>
+
+            <p>
+                Measure distraction patterns and reclaim intentional work.
+            </p>
+
+            <form class="email-form" id="emailForm">
+
+                <input
+                    type="email"
+                    id="emailInput"
+                    placeholder="Enter your email..."
+                    required
+                />
+
+                <button type="submit">
+                    Begin Session
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- TIMER SECTION -->
+    <section class="focus-section hidden" id="focusSection">
+
+        <div class="focus-card">
+
+            <h2>Set your focus duration</h2>
+
+            <div class="slider-wrapper">
+
+                <input
+                    type="range"
+                    min="1"
+                    max="6"
+                    value="2"
+                    id="focusSlider"
+                />
+
+                <div class="time-display">
+                    <span id="hourDisplay">2</span> Hours
+                </div>
+
+            </div>
+
+            <button id="startFocusBtn">
+                Start Focus Session
+            </button>
+
+            <div class="session-timer" id="sessionTimer">
+                02:00:00
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics reveal">
+
+        <div class="metrics-container">
+
+            <div class="metric-card">
+                <span>Distraction Events</span>
+                <h3 id="distractionCount">12</h3>
+            </div>
+
+            <div class="metric-card">
+                <span>Tab Switches</span>
+                <h3>7</h3>
+            </div>
+
+            <div class="metric-card">
+                <span>Idle Drift Time</span>
+                <h3>18m</h3>
+            </div>
+
+            <div class="metric-card">
+                <span>Focus Ratio</span>
+                <h3>72%</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about reveal">
+
+        <div class="about-content">
+
+            <h2>
+                Modern systems are training shallow attention.
+            </h2>
+
+            <p>
+                This project explores behavioral focus tracking,
+                distraction patterns, and cognitive fragmentation
+                in the modern digital environment.
+            </p>
+
+            <p>
+                Instead of maximizing productivity, the goal is to
+                understand attention itself.
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
